@@ -11,7 +11,7 @@ if(!window.__hooked){window.__hooked=1;window.__cap=[];
  const of=window.fetch;window.fetch=async function(i,o){const r=await of.apply(this,arguments);try{const u=String(i&&i.url||i);if(u.includes('search_items'))r.clone().json().then(j=>window.__cap.push({u,e:j.error||0,items:j.items||[]}))}catch(e){}return r}}
 if(window.__run)return 'already running';window.__run=1;
 
-const DAYS=70; // số ngày đăng tối đa
+const DAYS=60; // số ngày đăng tối đa (người dùng có thể nói 70/80)
 const K=JSON.parse(localStorage.aff_kwlist),log=';'+(localStorage.aff_s9log||''),todo=K.filter(k=>!log.includes(';'+k+':')),par=JSON.parse(localStorage.aff_catpar||'{}');
 const P=v=>{try{const j=JSON.parse(v);if(Array.isArray(j))return j.map(String)}catch(e){}return (v||'').split(/[,\s]+/).filter(Boolean)};
 const EX=new Set([...P(localStorage.aff_ex),...P(localStorage.aff_rej)]),lim=Date.now()/1000-DAYS*86400;
