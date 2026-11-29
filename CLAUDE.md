@@ -37,6 +37,17 @@ Dự án tìm sản phẩm Shopee làm affiliate (kênh Shopee Video) trên shop
 
 Theo dõi shop: `scripts/05_shop_tracker.js`, danh sách shop ở `data/shops.csv`. Mỗi shop kiểm 4 ngày/lần; chỉ đọc trang 2 khi cả trang 1 còn trong cửa sổ.
 
+## Thêm shop mới (người dùng gửi link shop)
+
+1. Bỏ shop đã có trong `data/shops.csv`.
+2. Shop phải tham gia trên 1 năm (dòng "Tham gia" trong chi tiết shop).
+3. Test hoa hồng: chọn sp **đăng trên 14 ngày** (sp mới có thể shop chưa kịp cài HH), ưu tiên sp có nhãn Hoa hồng Xtra.
+   Sp đầu không có HH Shopee Video thì test tiếp, **tối đa 5 sp**; chỉ cần 1 sp có HH Shopee Video là lấy shop.
+   Cả 5 sp không có → loại, ghi "đã test 5 sp, không có HH".
+4. Ghi tần suất ra hàng để xếp nhóm (hay_ra / kha_deu / thinh_thoang / lau_khong_ra).
+5. Xuất **tệp chờ duyệt** (.txt): tên, link, ngày tham gia, sp đã test + HH, số sp có HH/số sp test, nhóm dự kiến, lý do loại.
+   Chỉ thêm vào `data/shops.csv` sau khi người dùng duyệt.
+
 ## An toàn
 
 - Chỉ đọc. Không bấm "Lấy link", "Mua", "Thêm vào giỏ", không nhắn shop, không nhập mật khẩu.
