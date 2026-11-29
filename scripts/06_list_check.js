@@ -11,7 +11,7 @@
 // Đừng chạm/cuộn màn hình khi đang chạy (toạ độ sẽ lệch).
 
 const sl=ms=>new Promise(r=>setTimeout(r,ms));
-const MINS=4,MAXS=299,TH=35000;
+const MINS=2,MAXS=299,TH=35000;
 window.__lcCands=()=>{const C=JSON.parse(localStorage.aff_c9||'[]').concat(JSON.parse(localStorage.aff_c9b||'[]'));const M={};C.forEach(c=>M[String(c.i)]=c);return M};
 window.__lcCards=()=>[...document.querySelectorAll('.lcb-host')].map((h,i)=>{const a=h.closest('a')||(h.closest('li')||h.parentElement.parentElement).querySelector('a[href*="-i."]');const m=a?(a.getAttribute('href').match(/-i\.(\d+)\.(\d+)/)||[]):[];return {i,s:m[1],id:m[2],h}});
 window.__lcGo=async(kw,pg)=>{history.pushState({},'','/search?keyword='+encodeURIComponent(kw)+'&minPrice=300000&page='+(pg||0)+'&sortBy=ctime');dispatchEvent(new PopStateEvent('popstate',{state:{}}));

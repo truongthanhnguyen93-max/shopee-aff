@@ -27,7 +27,7 @@ const norm=it=>{const d=it.item_data||{};return it.item_basic||(d.itemid?{itemid
   const C=JSON.parse(localStorage.aff_c9||'[]'),seen=new Set(C.map(x=>String(x.i)));
   for(const it of cap.items){const b=norm(it);if(!b||!b.itemid)continue;const iid=String(b.itemid);if(EX.has(iid)||seen.has(iid))continue;
    if(!(b.label_ids||[]).includes(1718087960))continue; // Hoa hồng Xtra
-   if(b.ctime<lim)continue;const hs=b.historical_sold||0;if(hs<4||hs>299)continue;/* đã bán trên 3 (4-299) */if(b.price/1e5<300000)continue;
+   if(b.ctime<lim)continue;const hs=b.historical_sold||0;if(hs<2||hs>299)continue;/* đã bán 2-299 */if(b.price/1e5<300000)continue;
    if(bad.test(b.name||'')||bad.test(b.brand||''))continue;
    seen.add(iid);C.push({s:b.shopid,i:b.itemid,name:(b.name||'').slice(0,80),price:Math.round(b.price/1e5),ct:b.ctime,kw});n++}
   localStorage.aff_c9=JSON.stringify(C);if(cap.items.length<60)break;await new Promise(r=>setTimeout(r,9000+Math.random()*5000))}
