@@ -41,9 +41,9 @@ Theo dõi shop: `scripts/05_shop_tracker.js`, danh sách shop ở `data/shops.cs
 
 1. Bỏ shop đã có trong `data/shops.csv`.
 2. Shop phải tham gia trên 1 năm (dòng "Tham gia" trong chi tiết shop).
-3. Test hoa hồng: chọn sp **đăng trên 14 ngày** (sp mới có thể shop chưa kịp cài HH), ưu tiên sp có nhãn Hoa hồng Xtra.
-   Sp đầu không có HH Shopee Video thì test tiếp, **tối đa 5 sp**; chỉ cần 1 sp có HH Shopee Video là lấy shop.
-   Cả 5 sp không có → loại, ghi "đã test 5 sp, không có HH".
+3. Test hoa hồng: chỉ chọn sp **đăng trên 14 ngày** (sp mới có thể shop chưa kịp cài HH).
+   Test trước sp có nhãn **Hoa hồng Xtra**; không có HH Shopee Video thì kiểm tra **thêm 3 sp tiếp theo**.
+   Chỉ cần 1 sp có HH Shopee Video là lấy shop; cả 3 sp tiếp theo cũng không có → loại luôn, ghi số sp đã test.
 4. Ghi tần suất ra hàng để xếp nhóm (hay_ra / kha_deu / thinh_thoang / lau_khong_ra).
 5. Xuất **tệp chờ duyệt** (.txt): tên, link, ngày tham gia, sp đã test + HH, số sp có HH/số sp test, nhóm dự kiến, lý do loại.
    Chỉ thêm vào `data/shops.csv` sau khi người dùng duyệt.
