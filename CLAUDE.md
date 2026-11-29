@@ -17,7 +17,7 @@ Dự án tìm sản phẩm Shopee làm affiliate (kênh Shopee Video) trên shop
 ## Tiêu chí sản phẩm (mặc định)
 
 - Giá từ 300k (tìm với `minPrice=300000`), đăng không quá 60 ngày (người dùng có thể nói 70/80).
-- Đã bán trên 3 và dưới 200 (4–199), đọc ô "Đã Bán" ngay dưới tên sản phẩm (không có ô đó = 0 lượt bán).
+- Đã bán trên 3 và dưới 300 (4–299), đọc ô "Đã Bán" ngay dưới tên sản phẩm (không có ô đó = 0 lượt bán).
 - Có nhãn Hoa hồng Xtra (`label_ids` chứa `1718087960`) và HH Seller > 35.000đ.
 - Mỗi shop ≤ 3 sp một lượt. Không giới hạn số sp mỗi từ khóa/danh mục, miễn đủ tiêu chí.
 - Không FUJIHOME, không hàng quà tặng/[GIFT]/hộp bí ẩn/phiếu bảo hành, không sữa công thức; hàng cũ vẫn lấy.
