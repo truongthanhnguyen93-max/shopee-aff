@@ -1,4 +1,7 @@
-// Bước 3 (cách chính) – Kiểm tra HH Seller ngay trên TRANG KẾT QUẢ TÌM KIẾM bằng nút "Chi tiết" của tiện ích.
+// Bước 3 – Kiểm tra HH Seller trên TRANG KẾT QUẢ TÌM KIẾM bằng nút "Chi tiết" của tiện ích.
+// GHI CHÚ 30/11 lượt 2: cách này cần bấm chuột thật nên tab phải ở trước mặt (giành màn hình của người dùng)
+// và mỗi lượt gọi chỉ được 1 sp (~10-12s). Khi người dùng đang dùng Chrome, ưu tiên scripts/07_page_check.js:
+// mở trang sản phẩm ở tab nền, gộp 5 sp/lượt gọi (~12s/sp, không cần bấm), đọc cả Đã Bán + HH Seller.
 // Không mở trang sản phẩm → ~5 giây/sp, ít bị captcha.
 // Chạy ở tab kiểm tra. Lưu chuỗi này vào localStorage.aff_lc rồi chạy 1 lần để cài các hàm:
 //   await (new (Object.getPrototypeOf(async function(){}).constructor)(localStorage.aff_lc))()
