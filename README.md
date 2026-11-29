@@ -9,6 +9,7 @@ scripts/
   03_plan.js          chọn sản phẩm kế tiếp theo giới hạn từ khóa/shop
   04_check.js         đọc Đã bán + HH Seller trên trang sản phẩm (tiện ích hoa hồng)
   05_shop_tracker.js  theo dõi shop ra hàng mới, phân loại tần suất
+  06_list_check.js    kiểm tra HH Seller ngay trên trang kết quả bằng nút "Chi tiết" (nhanh, ít captcha)
 data/
   shops.csv                  38 shop đang theo dõi (kiểm tra 27/11/2026)
   keywords_2026-11-28.txt    từ khóa đã dùng lượt 28/11

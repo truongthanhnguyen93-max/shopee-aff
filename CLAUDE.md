@@ -29,8 +29,9 @@ Dự án tìm sản phẩm Shopee làm affiliate (kênh Shopee Video) trên shop
 1. Chống trùng: lịch sử ID trong memory `/areas/shopee-aff-found-products.md` + `localStorage.aff_ex`, `aff_rej`.
 2. Tìm: `scripts/01_search.js` chạy nền ở 2 tab (A/B), mỗi tab một nửa danh sách từ khóa.
 3. Xếp hàng đợi: `scripts/02_queue.js`.
-4. Kiểm tra: `scripts/03_plan.js` chọn 6–8 sp → `browser_batch` [navigate, `04_check.js`] cho từng sp.
-   Giãn 5–8 giây giữa các sp; thấy `RATELIMIT` thì chờ 3–5 phút rồi kiểm lại.
+4. Kiểm tra (cách chính, từ 29/11/2026): `scripts/06_list_check.js` – mở lại trang kết quả tìm kiếm ở tab kiểm tra, bấm nút "Chi tiết" của tiện ích trên các thẻ ứng viên (bấm chuột thật theo toạ độ), đọc HH Seller trong bảng bên phải. ~4-6 giây/sp, không mở trang sản phẩm.
+   Dự phòng: `scripts/03_plan.js` + `browser_batch` [navigate, `04_check.js`] mở từng trang sản phẩm. Thấy `RATELIMIT` thì chờ 3–5 phút.
+   Chỉ xuất link `https://shopee.vn/product/<shopid>/<itemid>`; không bấm "Lấy link".
 5. Xuất 2 file: `shopee_aff_<ngày>.txt` (tên / link / Giá | Đã bán | HH Seller | Đăng, xếp HH giảm dần) và `_links.txt`.
 6. Lưu ID đã giao vào memory + `aff_ex`; từ khóa vào `/areas/shopee-aff-keywords.md`.
 
