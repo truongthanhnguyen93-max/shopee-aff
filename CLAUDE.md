@@ -24,6 +24,15 @@ Dự án tìm sản phẩm Shopee làm affiliate (kênh Shopee Video) trên shop
 - Không trùng ID đã giao và không trùng cùng mẫu (giữ HH cao hơn). Từ khóa không dùng lại trong 15 ngày.
 - Các lượt gần đây loại nước hoa và quần áo.
 
+## Chọn từ khóa (học 01/12/2026)
+
+1. Không trùng 15 ngày — kiểm bằng script với toàn bộ nhật ký, không so bằng mắt.
+2. Loại cả từ gần trùng (vd "đai lưng" ~ "đai massage lưng"); giữ khi là sp khác hẳn ("máy hàn" ≠ "máy hàn miệng túi").
+3. Rải đều nhóm hàng (nhà bếp, sức khỏe/làm đẹp, mẹ & bé, thú cưng, thể thao, dã ngoại, ô tô/xe máy, phụ kiện, trang trí, công cụ, điện tử, văn phòng, y tế, làm vườn, an toàn, nhạc cụ); nhóm dùng nhiều lượt trước thì giảm.
+4. Từ khóa ngắn 2-3 từ, chỉ loại sp, không kèm hãng/model (từ có model ra ~1,5 ứng viên/từ, quá ít).
+5. Hiệu suất 0,35-0,84 sp đạt/từ → ~150 từ cho 50-56 sp. Chia tầng: Tầng 1 ~60 từ, thiếu mới chạy Tầng 2 ~90 từ.
+6. Ghi đoạn kiểm trùng (loại gì, giữ gì, rủi ro) và hiệu suất mỗi lượt vào nhật ký từ khóa.
+
 ## Quy trình
 
 1. Chống trùng: lịch sử ID trong memory `/areas/shopee-aff-found-products.md` + `localStorage.aff_ex`, `aff_rej`.
